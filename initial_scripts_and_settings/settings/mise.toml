@@ -19,7 +19,7 @@ pnpm = "12.26.0"
 qsv = "30.0.0"
 terraform = "1.17.3"
 
-aws-cli = "2.43.3"
+aws-cli = "2.43.4"
 circleci = "1.22.0"
 gcloud = "531.0.0"
 heroku = "11.14.0"
