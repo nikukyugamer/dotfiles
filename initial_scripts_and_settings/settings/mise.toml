@@ -22,7 +22,7 @@ terraform = "1.17.3"
 aws-cli = "2.43.7"
 circleci = "1.23.0"
 gcloud = "531.0.0"
-heroku = "11.14.0"
+heroku = "11.15.0"
 
 [settings]
 experimental = true
